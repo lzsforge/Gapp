@@ -1,6 +1,6 @@
 # Gapp
 
-Google 相册和 YouTube 的 Android 免 Root 补丁版。APK 请在本仓库的 [Releases](https://github.com/lzsforge/Gapp/releases) 下载。
+Google 相册和 YouTube 的 Android 免 Root 补丁版。下表列出已打包的版本。
 
 ## 安装包
 
